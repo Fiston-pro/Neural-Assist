@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Docker
+.docker/
+
+# IDEs
+.vscode/
+.idea/
+
+# Project Specific
+backend/documents/*
+!backend/documents/.gitkeep
+backend/qdrant_data/
